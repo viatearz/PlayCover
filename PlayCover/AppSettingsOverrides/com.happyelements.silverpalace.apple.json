@@ -1,0 +1,7 @@
+{
+    "enhanceBuiltinMouse": true,
+    "preventKeyboardBeepSound": true,
+    "createMetalCacheSymlink": true,
+    "forceUIViewLandscape": true,
+    "forceUIViewLandscapeArgs": ["GspUserCenterViewController", "FAQViewController"]
+}
